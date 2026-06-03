@@ -2,7 +2,8 @@
 
 ### Acknowledgement
 
-This repository is based on the lmt-analysis repository from Fabrice De Chaumont. Find the original repository here: [lmt-analysis](https://github.com/fdechaumont/lmt-analysis)
+This repository is based on the lmt-analysis repository from Fabrice De Chaumont.
+Find the original repository here: [lmt-analysis](https://github.com/fdechaumont/lmt-analysis)
 
 ### About
 
