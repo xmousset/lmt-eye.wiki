@@ -1,6 +1,6 @@
-[Introduction](https://github.com/xmousset/lmt-eye/wiki)
+[LMT-EYE](https://github.com/xmousset/lmt-eye/wiki)
 
-## LMT Documentation
+## Documentation
 * [Assembly Cheat Sheet](https://github.com/xmousset/lmt-eye/wiki/Live-Mouse-Tracker-‐-Assembly)
 * [Events](https://github.com/xmousset/lmt-eye/wiki/LMT-Events-Documentation)
 * [DataBase](https://github.com/xmousset/lmt-eye/wiki/LMT-SQLite-DataBase-Documentation)
