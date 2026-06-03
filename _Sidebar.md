@@ -1,4 +1,4 @@
-[Wiki](https://github.com/xmousset/lmt-eye/wiki)
+[Home page](https://github.com/xmousset/lmt-eye/wiki)
 
 ## Documentation
 * [Assembly Cheat Sheet](https://github.com/xmousset/lmt-eye/wiki/Live-Mouse-Tracker-‐-Assembly)
