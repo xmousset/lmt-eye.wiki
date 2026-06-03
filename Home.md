@@ -14,15 +14,15 @@ LMT-EYE is a comprehensive analysis tool designed to explore and analyze animal 
     _Load SQLite databases from LMT experiments and automatically rebuild behavioral events using customizable detection algorithms._
 
 **Comprehensive Reports**<br>
-    Generate detailed HTML reports featuring activity metrics, movement trajectories, behavioral events, sensor data (temperature, humidity, light), and animal-specific summaries.
+    _Generate detailed HTML reports featuring activity metrics, movement trajectories, behavioral events, sensor data (temperature, humidity, light), and animal-specific summaries._
 
 **Custom Events**<br>
-    Extend the analysis framework by creating custom behavioral event detectors tailored to your research needs.
+    _Extend the analysis framework by creating custom behavioral event detectors tailored to your research needs._
 
 **Comparative Analysis**<br>
-    Compare multiple experiments side-by-side to identify patterns, differences, and correlations across different experimental conditions or animal groups.
+    _Compare multiple experiments side-by-side to identify patterns, differences, and correlations across different experimental conditions or animal groups._
 
 **Data Exploration**<br>
-    Export tracking data as pandas DataFrames for further statistical analysis and visualization in your preferred tools.
+    _Export tracking data as pandas DataFrames for further statistical analysis and visualization in your preferred tools._
 
 LMT-EYE streamlines the entire workflow from raw tracking data to publication-ready visualizations, making it easier to extract biological insights from complex behavioral datasets.
