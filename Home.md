@@ -9,12 +9,16 @@ Find the original repository here: [lmt-analysis](https://github.com/fdechaumont
 
 LMT-EYE is a comprehensive analysis tool designed to explore and analyze animal behavior data from LMT (Laboratory Mouse Tracking) experiments.
 
-Key Capabilities:
-- **Database Analysis**<br>
+### Key Capabilities
+**Database Analysis**<br>
     _Load SQLite databases from LMT experiments and automatically rebuild behavioral events using customizable detection algorithms._
-- **Comprehensive Reports**: Generate detailed HTML reports featuring activity metrics, movement trajectories, behavioral events, sensor data (temperature, humidity, light), and animal-specific summaries.
-- **Custom Events**: Extend the analysis framework by creating custom behavioral event detectors tailored to your research needs.
-- **Comparative Analysis**: Compare multiple experiments side-by-side to identify patterns, differences, and correlations across different experimental conditions or animal groups.
-- **Data Exploration**: Export tracking data as pandas DataFrames for further statistical analysis and visualization in your preferred tools.
+**Comprehensive Reports**<br>
+    Generate detailed HTML reports featuring activity metrics, movement trajectories, behavioral events, sensor data (temperature, humidity, light), and animal-specific summaries.
+**Custom Events**<br>
+    Extend the analysis framework by creating custom behavioral event detectors tailored to your research needs.
+**Comparative Analysis**<br>
+    Compare multiple experiments side-by-side to identify patterns, differences, and correlations across different experimental conditions or animal groups.
+**Data Exploration**<br>
+    Export tracking data as pandas DataFrames for further statistical analysis and visualization in your preferred tools.
 
 LMT-EYE streamlines the entire workflow from raw tracking data to publication-ready visualizations, making it easier to extract biological insights from complex behavioral datasets.
