@@ -1,10 +1,10 @@
 # Live Mouse Tracker - Explore Your Experiments (LMT-EYE)
 
-## Acknowledgement
+### Acknowledgement
 
 This repository is based on the lmt-analysis repository from Fabrice De Chaumont. Find the original repository here: [lmt-analysis](https://github.com/fdechaumont/lmt-analysis)
 
-## About
+### About
 
 LMT-EYE is a comprehensive analysis tool designed to explore and analyze animal behavior data from LMT (Laboratory Mouse Tracking) experiments.
 
