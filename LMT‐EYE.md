@@ -1,4 +1,4 @@
-# Live Mouse Tracker - Explore Your Experiments (LMT-EYE)
+# Live Mouse Tracker - Explore Your Experiments
 
 ### Acknowledgement
 
