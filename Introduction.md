@@ -1,28 +1,22 @@
-# lmt-eye
-
-Live Mouse Tracker - Explore Your Experiments
+# Live Mouse Tracker - Explore Your Experiments (LMT-EYE)
 
 ## Acknowledgement
 
 This repository is based on the lmt-analysis repository from Fabrice De Chaumont. Find the original repository here: [lmt-analysis](https://github.com/fdechaumont/lmt-analysis)
 
-## What can you do with this package ?
+## About
 
-lmt-analysis provides all the analysis tools needed to extract information from the tracking performed by [live mouse tracker / MiceCraft](https://micecraft.org/lmt).
+LMT-EYE is a comprehensive analysis tool designed to explore and analyze animal behavior data from LMT (Laboratory Mouse Tracking) experiments.
 
-![Alt text](/LMT/images/lmt-mice-tracking.jpg?raw=true "live mouse tracker")
-This view shows the basic output of live mouse tracker, and this package let you get the juice of it :)
+Key Capabilities
+Database Analysis: Load SQLite databases from LMT experiments and automatically rebuild behavioral events using customizable detection algorithms.
 
-With this package, you can
+Comprehensive Reports: Generate detailed HTML reports featuring activity metrics, movement trajectories, behavioral events, sensor data (temperature, humidity, light), and animal-specific summaries.
 
-- draw trajectories of the animals
-- filter trajectories
-- access the detection at each frame and the masks of the animals
-- access your lmt .sqlite database files and query them to get the graph or output you need
-- compute the following events (and create your own)
+Custom Events: Extend the analysis framework by creating custom behavioral event detectors tailored to your research needs.
 
-![Alt text](/LMT/images/events.jpg?raw=true "live mouse tracker events")
+Comparative Analysis: Compare multiple experiments side-by-side to identify patterns, differences, and correlations across different experimental conditions or animal groups.
 
-# Tutorial
+Data Exploration: Export tracking data as pandas DataFrames for further statistical analysis and visualization in your preferred tools.
 
-A full tutorial is available [in this google doc](https://docs.google.com/presentation/d/1wR7JM2vq5ZjugrwDe4YuuKJm0MWIvkHAvrOH7mQNOEk/edit?usp=sharing)
+LMT-EYE streamlines the entire workflow from raw tracking data to publication-ready visualizations, making it easier to extract biological insights from complex behavioral datasets.
