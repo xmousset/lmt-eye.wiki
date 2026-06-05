@@ -6,3 +6,4 @@
 
 ## Events description
 * [Official events](https://github.com/xmousset/lmt-eye/wiki/Official-events)
+* [Custom events](https://github.com/xmousset/lmt-eye/wiki/Custom-events)
