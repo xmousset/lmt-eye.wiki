@@ -12,5 +12,5 @@ To get more detailed information on a specific event, go see the BuildEvent___.p
 - **Over house**: *The animal is on top of the house. Detected when the animal is 25-100 pixels from the corner and its head (massZ) is above 130.*
 
 #### BuildEventWaterPoint.py
-- **Water Zone**: *The animal is in the zone around the water source. Detected when the animal is within 2x MAX_DISTANCE_TO_POINT from position (398, 353).*
-- **Water Stop**: *The animal is stopped and drinking at the water point. Detected when the animal is within MAX_DISTANCE_TO_POINT from the water source position and the animal is in a "Stop" event.*
+- **Water Zone**: *The animal is in the zone around the water source. Detected when the animal is within 10 cm from the water source position (398, 353).*
+- **Water Stop**: *The animal is stopped and drinking at the water point. Detected when the animal is within 5 cm from the water source position and the animal is in a "Stop" event for at least 2 seconds.*
