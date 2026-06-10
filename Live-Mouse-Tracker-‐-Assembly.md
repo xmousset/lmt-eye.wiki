@@ -75,7 +75,7 @@ Install Java 8 (64-bit) using [Java's website](https://www.java.com/fr/download)
 
 ### LMT software
 
-Download the latest version of LMT from the official website (or use this [download link](https://micecraft.org/lmt/download/Live%20Mouse%20Tracker%20-%20version%20Summer%202025%20-%20build%201265.zip)). Unzip the folder to the desired directory.
+Download the latest version of LMT from the official website (or use this download link [version June-2026](https://micecraft.org/lmt/download/Live%20Mouse%20Tracker%20-%20version%20June%202026%20-%20build%201271.zip). Unzip the folder to the desired directory.
 
 ## Antennas - _**MUST BE SKIPPED**_
 
