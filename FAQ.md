@@ -1,2 +1,2 @@
-### Video stuttering
-Go to: video paramters >> kinect >> untick "sound improvment"
+**Video stuttering**<br>
+_Go to: video paramters >> kinect >> untick "improve sound"_
