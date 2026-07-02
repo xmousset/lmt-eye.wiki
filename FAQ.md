@@ -1,2 +1,8 @@
-## Video stuttering
-Go to: video paramters >> kinect >> untick "improve sound"
+## Just in case.
+It is always a good thing to update windows fully. Check all updates and also the "advanced optional updates".
+
+## The video is stuttering.
+Go to: settings >> sound >> all audio devices >> Kinect >> untick "enhanced sound"
+
+## The is not displayed when starting LMT.
+Download the Kinect SDK software ([Microsoft link](https://www.microsoft.com/en-us/download/details.aspx?id=44561)), install it and click on the "play" button the verify all drivers.
